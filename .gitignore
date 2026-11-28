@@ -28,3 +28,7 @@ desktop.ini
 # App / Internal caches
 .kilo/
 
+# Separate Projects (Tracked in their own repositories)
+hackerrank_python/
+python_research_paper_review/
+
